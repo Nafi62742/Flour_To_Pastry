@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#ffe4ee"/>
+  <g fill="none" stroke="#ff2377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 150h90v-40a10 10 0 0 0-10-10H65a10 10 0 0 0-10 10z"/>
+    <path d="M55 122c10 8 20 8 30 0s20-8 30 0 20 8 30 0"/>
+    <path d="M45 150h110"/>
+    <path d="M100 100V78"/>
+    <path d="M100 58c-6 6-6 12 0 14 6-2 6-8 0-14z" fill="#ff2377"/>
+  </g>
+  <text x="100" y="180" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="14" fill="#c72d68">Photo coming soon</text>
+</svg>
