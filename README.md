@@ -11,6 +11,22 @@
 
 ---
 
+## Preview
+
+![Home page](screenshots/home.png)
+
+| Menu | Order |
+| --- | --- |
+| ![Menu page](screenshots/menu.png) | ![Order page](screenshots/orders.png) |
+
+| Registration | Profile |
+| --- | --- |
+| ![Registration page](screenshots/registration.png) | ![Profile page](screenshots/profile.png) |
+
+| About |
+| --- |
+| ![About page](screenshots/about.png) |
+
 ## Pages
 
 | Page | What it shows |
@@ -41,6 +57,7 @@ Flour_To_Pastry/
 ├── css/                 # page styles, Bootstrap and icon fonts
 ├── js/                  # Bootstrap bundle
 ├── images/              # logo, cake photos, social icons
+├── screenshots/         # page previews used in this README
 ├── videos/              # CHEESECAKE.mp4
 ├── flour_to_pastry.sql  # database schema and sample data
 └── Flour_To_Pastry.zip  # earlier PHP + MySQL version of the site
@@ -61,13 +78,6 @@ The pages are static, so no build step is needed:
 `flour_to_pastry.sql` creates the `flour_to_pastry` database with these tables: `cakeinfo`, `type2cake` and `type3cake` (menu items), `userdata` (customers), `admin` and `loginstatus`.
 
 The HTML pages don't read from it yet. The PHP version that does (`Connect.php`, `Menu.php`, login and registration) is in `Flour_To_Pastry.zip` and was built for XAMPP. To try it, import the SQL file in phpMyAdmin and serve the extracted PHP files from `htdocs`.
-
-## Status
-
-- [x] Responsive design for every page
-- [ ] Menu photos for every cake (most cards still use a placeholder image)
-- [ ] Connect the order and sign-up forms to the database
-- [ ] Host the site and database online
 
 ## Team
 
