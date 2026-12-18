@@ -13,19 +13,19 @@
 
 ## Preview
 
-![Home page](screenshots/home.png)
+![Home page](https://raw.githubusercontent.com/Nafi62742/Flour_To_Pastry/dev/screenshots/home.png)
 
 | Menu | Order |
 | --- | --- |
-| ![Menu page](screenshots/menu.png) | ![Order page](screenshots/orders.png) |
+| ![Menu page](https://raw.githubusercontent.com/Nafi62742/Flour_To_Pastry/dev/screenshots/menu.png) | ![Order page](https://raw.githubusercontent.com/Nafi62742/Flour_To_Pastry/dev/screenshots/orders.png) |
 
 | Registration | Profile |
 | --- | --- |
-| ![Registration page](screenshots/registration.png) | ![Profile page](screenshots/profile.png) |
+| ![Registration page](https://raw.githubusercontent.com/Nafi62742/Flour_To_Pastry/dev/screenshots/registration.png) | ![Profile page](https://raw.githubusercontent.com/Nafi62742/Flour_To_Pastry/dev/screenshots/profile.png) |
 
 | About |
 | --- |
-| ![About page](screenshots/about.png) |
+| ![About page](https://raw.githubusercontent.com/Nafi62742/Flour_To_Pastry/dev/screenshots/about.png) |
 
 ## Pages
 
@@ -57,7 +57,6 @@ Flour_To_Pastry/
 ├── css/                 # page styles, Bootstrap and icon fonts
 ├── js/                  # Bootstrap bundle
 ├── images/              # logo, cake photos, social icons
-├── screenshots/         # page previews used in this README
 ├── videos/              # CHEESECAKE.mp4
 ├── flour_to_pastry.sql  # database schema and sample data
 └── Flour_To_Pastry.zip  # earlier PHP + MySQL version of the site
